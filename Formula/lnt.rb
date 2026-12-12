@@ -4,28 +4,28 @@
 class Lnt < Formula
   desc "Lintang: an automated code review agent"
   homepage "https://lintang.ai"
-  version "1.4.0"
+  version "1.5.0"
   license :cannot_represent
 
   on_macos do
     on_arm do
-      url "https://github.com/lintang-ai/lnt/releases/download/v1.4.0/lnt-darwin-arm64.tar.gz"
-      sha256 "2f36743e5354812090a3bd76aabf80251fbe4769b14b4edd15d64271e187fb2a"
+      url "https://github.com/lintang-ai/lnt/releases/download/v1.5.0/lnt-darwin-arm64.tar.gz"
+      sha256 "3bfe3fd392a4247b9953dd668c7650ff826be1cd09428f35e0e57484a11ebbbf"
     end
     on_intel do
-      url "https://github.com/lintang-ai/lnt/releases/download/v1.4.0/lnt-darwin-x64.tar.gz"
-      sha256 "b0c69b1fe687cedb3be28ff3ed1265adb76312f40ac5fd90e1b5fa7d815eb609"
+      url "https://github.com/lintang-ai/lnt/releases/download/v1.5.0/lnt-darwin-x64.tar.gz"
+      sha256 "8955990d0a8f9c546921b0631b985fdef8f766a7b2ddfeeaa3c67736f29e17e7"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/lintang-ai/lnt/releases/download/v1.4.0/lnt-linux-arm64.tar.gz"
-      sha256 "031016c400346f84994de5ae794aa8e0ce69f3350f80aa7752bd0ecbe3a10c55"
+      url "https://github.com/lintang-ai/lnt/releases/download/v1.5.0/lnt-linux-arm64.tar.gz"
+      sha256 "b13ba9fb2651ef7b310da093dc4dc8c500be1aaf25cf09327f3bd8744b7e1597"
     end
     on_intel do
-      url "https://github.com/lintang-ai/lnt/releases/download/v1.4.0/lnt-linux-x64.tar.gz"
-      sha256 "a3fa6d423c2744b06a387bc8b799efec4b8a91f8504964483859d68ca46c2153"
+      url "https://github.com/lintang-ai/lnt/releases/download/v1.5.0/lnt-linux-x64.tar.gz"
+      sha256 "214cce9bc606cdf8babf8074f2237862c362187395a85f8930ef5cbf36bd80ef"
     end
   end
 
